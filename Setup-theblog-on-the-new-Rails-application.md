@@ -14,9 +14,12 @@ and one more at the begin of the `Gemfile`:
 
 and run `bundle install`.
 
-Then add the following line to your `config/routes.rb`:
+Then add the following lines to your `config/routes.rb`:
 
-`mount Theblog::Engine, at: "/blog"`
+`
+mount Incarnator::Engine, at: "/auth"
+mount Theblog::Engine, at: "/blog"
+`
 
 Run
 
