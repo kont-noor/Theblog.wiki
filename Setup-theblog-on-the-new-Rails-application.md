@@ -18,6 +18,7 @@ Then add the following lines to your `config/routes.rb`:
 
 `
 mount Incarnator::Engine, at: "/auth"
+
 mount Theblog::Engine, at: "/blog"
 `
 
